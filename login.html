@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stock Trading System - Login</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        .wrapper {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .login-card {
+            background: white;
+            width: 100%;
+            max-width: 420px;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #1f2d3d;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            margin-top: 16px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .btn-login {
+            background: #1f3b57;
+            color: white;
+        }
+
+        .btn-login:hover {
+            background: #163047;
+        }
+
+        .btn-create {
+            background: #198754;
+            color: white;
+            margin-top: 12px;
+        }
+
+        .btn-create:hover {
+            background: #157347;
+        }
+
+        .message {
+            margin-top: 18px;
+            text-align: center;
+            font-size: 14px;
+            color: #444;
+            min-height: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="login-card">
+            <h1>Stock Trading System</h1>
+            <p class="subtitle">Customer Login / Account Creation</p>
+
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter your username" />
+
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter your password" />
+
+            <button class="btn btn-login" onclick="loginUser()">Log In</button>
+            <button class="btn btn-create" onclick="createAccount()">Create New Account</button>
+
+            <div class="message" id="message"></div>
+        </div>
+    </div>
+
+<script>
+function loginUser() {
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+
+    if (username === "" || password === "") {
+        alert("Please enter both username and password.");
+        return;
+    }
+
+    window.location.href = "portfolio.html";
+}
+
+function createAccount() {
+    window.location.href = "create-account.html";
+}
+</script>
+
+</body>
+</html>

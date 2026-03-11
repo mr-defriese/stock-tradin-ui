@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stock Trading System - Create Account</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        .wrapper {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .form-card {
+            background: white;
+            width: 100%;
+            max-width: 450px;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+                h1 {
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #1f2d3d;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            margin-top: 14px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+                .btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 18px;
+        }
+
+        .btn-create {
+            background: #198754;
+            color: white;
+        }
+
+        .btn-back {
+            background: #1f3b57;
+            color: white;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="form-card">
+
+        <h1>Create Account</h1>
+        <p class="subtitle">Enter customer account information</p>
+
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" placeholder="Enter full name" />
+
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Choose a username" />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter email address" />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Create a password" />
+        
+<button class="btn btn-create" onclick="submitAccount()">Create Account</button>
+<button class="btn btn-back" onclick="goBack()">Back to Login</button>
+
+</div>
+</div>
+
+<script>
+function submitAccount() {
+
+    const fullname = document.getElementById("fullname").value;
+    const username = document.getElementById("username").value;
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+
+    if (!fullname || !username || !email || !password) {
+        alert("Please complete all fields.");
+        return;
+    }
+
+    alert("Account created successfully for " + fullname + ".");
+    window.location.href = "portfolio.html";
+}
+
+function goBack() {
+    window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>        
